@@ -4,7 +4,7 @@ date: 2026-06-08 00:00:00 +0000
 categories: [Web, Bypass]
 tags: [Captcha Triggering Bypass, Crawling]
 image:
-  path: ../assets/img/POST(5)/end.jpg
+  path: ../assets/img/322e104a-f6ef-4162-bef3-259316bbfe67/end.jpg
 ---
 
 Hello Friend, Today I'm Going To Explain How I Bypassed Captcha Triggering Because the Help of Crawling That Made Me Able To Bruteforce Passwords and Usernames as Much as I Want .
@@ -21,15 +21,15 @@ katana -u https://www.example.com/ --jc | tee katana.txt ; cat katana.txt | uro 
 
 Opened the File in Sublime and Hit Ctrl+F and Typed `login`
 
-![](../assets/img/POST(5)/found.png)
+![](../assets/img/322e104a-f6ef-4162-bef3-259316bbfe67/found.png)
 *Found*
 
-Login-Page: ![https://www.example.com/hab_usuarios/loginusuario.asp?p=E-X-X-X-X-X-X-X-X-X-X](https://www.example.com/hab_usuarios/loginusuario.asp?p=E-X-X-X-X-X-X-X-X-X-X)
+Login-Page: 
 
-![](../assets/img/POST(5)/new.png)
+![](../assets/img/322e104a-f6ef-4162-bef3-259316bbfe67/new.png)
 *Main Login Page*
 
-![](../assets/img/POST(5)/old.png)
+![](../assets/img/322e104a-f6ef-4162-bef3-259316bbfe67/old.png)
 *Old and Forgotten Login Page (notUsed)*
 
 * * *
@@ -60,7 +60,7 @@ Te: trailers
 {"email":"attacker@example.com","password":"AAAAAAAAAAAAAAAAAAAA123a@"}
 ```
 
-![](../assets/img/POST(5)/mainblocked.png)
+![](../assets/img/322e104a-f6ef-4162-bef3-259316bbfe67/mainblocked.png)
 *403 Forbidden*
 
 ### Old :
@@ -89,7 +89,7 @@ Priority: u=0
 rol=particular&idioma=E&usuario=example%40example.com&password=AAAAAAAAAAAAAAAAAAAA123a%40&cookies=no&action=login
 ```
 
-![](../assets/img/POST(5)/captcha.png)
+![](../assets/img/322e104a-f6ef-4162-bef3-259316bbfe67/captcha.png)
 *Captcha Triggered*
 
 * * *
@@ -100,7 +100,7 @@ rol=particular&idioma=E&usuario=example%40example.com&password=AAAAAAAAAAAAAAAAA
 
 I Tried a Bunch of Stuff Until One Something Successed Which is `X-Forwarded-For` Header With Any IP Value like 1.1.1.1, 192.168.1.1, 8.8.8.8, 127.0.0.1, anval ....
 
-![](../assets/img/POST(5)/bypassed.png)
+![](../assets/img/322e104a-f6ef-4162-bef3-259316bbfe67/bypassed.png)
 *Captcha Triggered*
 
 Returning ID, and Cookies in the Headers To the User Session. Which Completely Bypassed the Captcha Triggering After Blocking !

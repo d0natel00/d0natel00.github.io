@@ -4,7 +4,7 @@ date: 2026-04-29 00:00:00 +0000
 categories: [Web, Information Disclosure]
 tags: [Grafana]
 image:
-  path: ../assets/img/POST(4)/thumb.jpg
+  path: ../assets/img/d1ef353-d17a-41b2-bc97-6f530415f0e6/thumb.jpg
   alt: InfoDisclosureImage
 ---
 
@@ -22,7 +22,7 @@ Hello Friend, Today I’m Going To Explain How I found Grafana ADMIN NAMED (You 
 
 View-Here: [https://grafana.com/docs/grafana/latest/administration/roles-and-permissions/](https://grafana.com/docs/grafana/latest/administration/roles-and-permissions/)
 
-![](../assets/img/POST(4)/views1.png)
+![](../assets/img/d1ef353-d17a-41b2-bc97-6f530415f0e6/views1.png)
 
 **Even, The Least Role Which is Viewer Only Leaked Severity is High !**
 
@@ -75,19 +75,19 @@ Score: **9.8 (Critical)**
 
 Those JSON Files Are Used By Developers For Debugging, Instead of a Big Obfuscated JS File That No One Can Understand When They Are Developing the APP in The DevTools (Developing and Debugging Purposes)
 
-![](../assets/img/POST(4)/aisummary.png)
+![](../assets/img/d1ef353-d17a-41b2-bc97-6f530415f0e6/aisummary.png)
 *AI Summary*
 
 #### How I Found the API Key ?
 
 I Found The Key in Just 10 Minutes, I Was Clicking Everything Inspecting the FrontEnd SourceCode JavaScript Files :
 
-![](../assets/img/POST(4)/jsfile.png)
+![](../assets/img/d1ef353-d17a-41b2-bc97-6f530415f0e6/jsfile.png)
 *FrontEnd SourceCode*
 
 **Clicking That Js File Path, I found It Was Obfuscated But It has a .map File**
 
-![](../assets/img/POST(4)/sourcemapping.png)
+![](../assets/img/d1ef353-d17a-41b2-bc97-6f530415f0e6/sourcemapping.png)
 *Map File Exists*
 
 and Then Navigated To that Map File, Clicked `CTRL + F` and **Hit Common Words** Like :
@@ -100,12 +100,12 @@ key =
 
 and Found a _**1 Match**_ to `apiKey =`
 
-![](../assets/img/POST(4)/apiMapFile.png)
+![](../assets/img/d1ef353-d17a-41b2-bc97-6f530415f0e6/apiMapFile.png)
 *API KEY Match Found*
 
 the Api Key is Base64 Encoded and a url , So When I Went To Decode it I Found That
 
-![](../assets/img/POST(4)/b64decoded.png)
+![](../assets/img/d1ef353-d17a-41b2-bc97-6f530415f0e6/b64decoded.png)
 *ADMIN ??!*
 
 **I Found the admin Word and the Adrenaline Rush Blowed My Brain . I Though That `<redacted>-admin` That I Have the Admin Api Key !**
@@ -114,7 +114,7 @@ Nav Url `automation.<redacted>.com (Grafana Web UI)`
 
 **Without** the **Authorization Header With the** `**Bearer (Api Key)**` :
 
-![](../assets/img/POST(4)/unauth.png)
+![](../assets/img/d1ef353-d17a-41b2-bc97-6f530415f0e6/unauth.png)
 *Unauthorized*
 
 #### **Checking Validation** :
@@ -125,7 +125,7 @@ I Requested a GET Request To https://`automation.<redacted>.com/api/datasources`
 
 and It **Responded** !! (**VALID**)
 
-![](../assets/img/POST(4)/responded.png)
+![](../assets/img/d1ef353-d17a-41b2-bc97-6f530415f0e6/responded.png)
 
 From That Situation **I Forgot to Query** `https://automation.<redacted>.com/api/user` **To Check The Api Key Permissions, And Reported the Thing Relying on ADMIN Word and the Decoded Key.**
 
@@ -137,7 +137,7 @@ After Reporting, Waiting Some time (~Week) For the First Response. I Just Used t
 
 **And I Found That Ridiculous Thing That Made it From Critical → High**
 
-![](../assets/img/POST(4)/false.png)
+![](../assets/img/d1ef353-d17a-41b2-bc97-6f530415f0e6/false.png)
 _**Not a GrafanaAdmin**_
 
 ```json
@@ -313,7 +313,7 @@ and the Triager Changed the Severity Because of That .
 
 I Didn’t Get Mad Because It’s My Fault That I didn’t Check First. and Second It’s a VDP By the Way I’m Doing This For Fun. But I Learned From It !
 
-![](../assets/img/POST(4)/resolved.png)
+![](../assets/img/d1ef353-d17a-41b2-bc97-6f530415f0e6/resolved.png)
 _**Resolved (Closed)**_
 
 #### What I Learned ?

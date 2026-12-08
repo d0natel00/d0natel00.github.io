@@ -4,7 +4,7 @@ date: 2026-05-16 00:00:00 +0000
 categories: [Web,Injection]
 tags: [Hyper Link Injection, Open Redirect, Poor Design]
 image:
-  path: ../assets/img/POST(2)/a1d2afee8c6f974777a013df4b1cae23.jpg
+  path: ../assets/img/c8f793-adaf-4fb5-b8cd-f17422a5b811/a1d2afee8c6f974777a013df4b1cae23.jpg
   alt: Jesse
 ---
 
@@ -16,7 +16,7 @@ Hello Friend, Today I’m Going To Explain How I Found a Hyperlink Injection Vul
 
 If You Don’t Know, Hyper Link Injection is A Vulnerability Where There is An Input Will Be Reflected in Automated Template Like a Mail. But, The Attacker Can Exploit the Poor Sanitization and Inject Malicious Links Into That Message. Then, The User Sees It Comes From a Trusted Brand or Company And Clicks It .
 
-![AI Summary](../assets/img/POST(2)/1.png)
+![AI Summary](../assets/img/c8f793-adaf-4fb5-b8cd-f17422a5b811/1.png)
 *AI Summary*
 
 ---
@@ -25,7 +25,7 @@ If You Don’t Know, Hyper Link Injection is A Vulnerability Where There is An I
 
 **It Begin With a Weird Behaviour Which is When I Tried to Edit the Username To Something Like `<h1>Name</h1>` It Passed me Without Any Alert or Something, That’s Not a Bug. But, It Caught Me Attention Of How Can I Exploit This ?!**
 
-![HTML Tags Passed Normally](../assets/img/POST(2)/2.png)
+![HTML Tags Passed Normally](../assets/img/c8f793-adaf-4fb5-b8cd-f17422a5b811/2.png)
 *Html Passed Without Any Problems*
 
 I Thought For a While, and **Recognized** That When I **Update the Email** a ***Mail (Triggered) Sent To The New Email*** Saying The `Settings of The Account Has Updated` *Because “By Design” in The App There is Nothing Called Email Verfication* !
@@ -38,12 +38,12 @@ Updated the Name, Style Color Was This Because The App Was `White` and `rgb(19,6
 <h1 style="color: rgb(19,68,106)">Free Coupon</h1><a href="https://evil.com">Gift</a><br>Anonymous
 ```
 
-![Before the Attack](../assets/img/POST(2)/5.png)
+![Before the Attack](../assets/img/c8f793-adaf-4fb5-b8cd-f17422a5b811/5.png)
 *Set the Username To a Malicious One*
 
 And What I Expected Happened, We Got Hyperlink Injection Via Updating Email Function
 
-![HyperLink Injection Exists](../assets/img/POST(2)/6.png)
+![HyperLink Injection Exists](../assets/img/c8f793-adaf-4fb5-b8cd-f17422a5b811/6.png)
 *We Have Got HLI Successfully Via Update Email Function*
 
 And I Got Another Something Interesting, When My Mouse Was Over the (a) Tag Gift . It Appeared Under
@@ -58,8 +58,8 @@ http://click.<redacted>.com/ss/c/u001.ovViWmuu4Gczm1GLN92JiQk_MXUaimqdAbCwFNYr2X
 
 _Which, is A Separate Vulnerability and Made The HyperLink Injection Obfuscated and More Trusted [Perfect]_
 
-![Redirection](../assets/img/POST(2)/7.png)
+![Redirection](../assets/img/c8f793-adaf-4fb5-b8cd-f17422a5b811/7.png)
 *Redirection*
 
-![Before the Attack](../assets/img/POST(2)/cr7-cristiano-ronaldo-gif-xjzge0en39h8rijn.gif)
+![Before the Attack](../assets/img/c8f793-adaf-4fb5-b8cd-f17422a5b811/cr7-cristiano-ronaldo-gif-xjzge0en39h8rijn.gif)
 *GoodBye*
