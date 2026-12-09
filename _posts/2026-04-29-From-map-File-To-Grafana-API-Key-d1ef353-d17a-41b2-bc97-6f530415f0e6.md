@@ -1,5 +1,5 @@
 ---
-title: "Map File Leaded Me To Editor's Grafana API Key With a Plot Twist, I Think It's Admin ?"
+title: "A Map File Led Me to an Editor Grafana API Key (With a Plot Twist: Is It Admin?)"
 date: 2026-04-29 00:00:00 +0000
 categories: [Web, Information Disclosure]
 tags: [Grafana]

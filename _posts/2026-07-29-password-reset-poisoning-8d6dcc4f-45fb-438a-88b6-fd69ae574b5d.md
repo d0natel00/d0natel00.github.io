@@ -1,5 +1,5 @@
 ---
-title: "The Developers Gave Me the Golden Plate to Poison Their Password Reset Links"
+title: "The Developers Handed Me a Silver Platter to Poison Their Password Reset Links"
 date: 2026-07-29 00:00:00 +0000
 categories: [Web, Injection]
 tags: [Password Reset Poisoning]

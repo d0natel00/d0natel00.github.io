@@ -1,0 +1,251 @@
+---
+layout: page
+title: "404: Page not found"
+permalink: /404.html
+---
+
+<div class="gh404-wrapper" id="gh404-stage">
+  <div class="gh404-sky">
+    <svg class="gh404-scene" viewBox="0 0 760 360" role="img" aria-label="404 illustrated landscape">
+      <defs>
+        <linearGradient id="gh404-sky-grad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#050a14" />
+          <stop offset="48%" stop-color="#0c182c" />
+          <stop offset="82%" stop-color="#172c4a" />
+          <stop offset="100%" stop-color="#223b5e" />
+        </linearGradient>
+        <radialGradient id="gh404-horizon-haze" cx="38%" cy="76%" r="55%">
+          <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
+          <stop offset="55%" stop-color="#ff3b47" stop-opacity="0.08" />
+          <stop offset="100%" stop-color="#0c182c" stop-opacity="0" />
+        </radialGradient>
+        <radialGradient id="gh404-planet-shade" cx="32%" cy="30%" r="70%">
+          <stop offset="0%" stop-color="#4e79a7" />
+          <stop offset="45%" stop-color="#213a5c" />
+          <stop offset="82%" stop-color="#0d192b" />
+          <stop offset="100%" stop-color="#070e1a" />
+        </radialGradient>
+        <radialGradient id="gh404-planet-halo" cx="50%" cy="50%" r="50%">
+          <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.16" />
+          <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+        </radialGradient>
+        <radialGradient id="gh404-moon-shade" cx="30%" cy="32%" r="70%">
+          <stop offset="0%" stop-color="#9fb8d6" />
+          <stop offset="55%" stop-color="#3c5678" />
+          <stop offset="100%" stop-color="#0d1829" />
+        </radialGradient>
+        <linearGradient id="gh404-mesa" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#142640" />
+          <stop offset="100%" stop-color="#0b1628" />
+        </linearGradient>
+        <linearGradient id="gh404-dune-mid" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#1a3152" />
+          <stop offset="35%" stop-color="#11223b" />
+          <stop offset="100%" stop-color="#091322" />
+        </linearGradient>
+        <linearGradient id="gh404-dune-front" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#142642" />
+          <stop offset="55%" stop-color="#0c182b" />
+          <stop offset="100%" stop-color="#060c17" />
+        </linearGradient>
+        <linearGradient id="gh404-cloak" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#243652" />
+          <stop offset="48%" stop-color="#121c2e" />
+          <stop offset="100%" stop-color="#070c16" />
+        </linearGradient>
+        <linearGradient id="gh404-cloak-fold" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#0a101c" />
+          <stop offset="100%" stop-color="#04070d" />
+        </linearGradient>
+        <radialGradient id="gh404-lantern-glow" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#e0f7ff" stop-opacity="0.95" />
+          <stop offset="35%" stop-color="#38bdf8" stop-opacity="0.55" />
+          <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+        </radialGradient>
+        <radialGradient id="gh404-eye-glint" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#ffffff" />
+          <stop offset="32%" stop-color="#ff3b47" />
+          <stop offset="100%" stop-color="#ff3b47" stop-opacity="0" />
+        </radialGradient>
+        <radialGradient id="gh404-shadow" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#02050a" stop-opacity="0.72" />
+          <stop offset="65%" stop-color="#02050a" stop-opacity="0.28" />
+          <stop offset="100%" stop-color="#02050a" stop-opacity="0" />
+        </radialGradient>
+        <linearGradient id="gh404-drone-body" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#4d688f" />
+          <stop offset="50%" stop-color="#1c2c45" />
+          <stop offset="100%" stop-color="#0b1320" />
+        </linearGradient>
+        <radialGradient id="gh404-star-lamp" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.38" />
+          <stop offset="55%" stop-color="#0ea5e9" stop-opacity="0.14" />
+          <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+        </radialGradient>
+        <path id="gh404-star-5" d="M0 -4.5 L1.2 -1.4 L4.4 -1.4 L1.8 0.8 L2.8 4 L0 2 L-2.8 4 L-1.8 0.8 L-4.4 -1.4 L-1.2 -1.4 Z" />
+        <clipPath id="gh404-planet-front">
+          <rect x="440" y="96" width="210" height="80" />
+        </clipPath>
+      </defs>
+
+      <rect width="760" height="360" fill="url(#gh404-sky-grad)" />
+      <rect width="760" height="360" fill="url(#gh404-horizon-haze)" />
+
+      <g class="gh404-stars" fill="#7dd3fc">
+        <g class="gh404-star-a">
+          <circle cx="144" cy="54" r="9" fill="url(#gh404-star-lamp)">
+            <animate attributeName="r" values="4;10;4" dur="2.8s" repeatCount="indefinite" />
+          </circle>
+          <use href="#gh404-star-5" transform="translate(144 54) scale(1.05)" />
+          <circle cx="484" cy="36" r="7" fill="url(#gh404-star-lamp)">
+            <animate attributeName="r" values="3;8;3" dur="2.8s" repeatCount="indefinite" />
+          </circle>
+          <use href="#gh404-star-5" transform="translate(484 36) scale(0.8)" fill="#93c5fd" />
+          <use href="#gh404-star-5" transform="translate(84 152) scale(0.55)" />
+        </g>
+        <g class="gh404-star-b">
+          <circle cx="376" cy="24" r="9.5" fill="url(#gh404-star-lamp)">
+            <animate attributeName="r" values="4;10.5;4" dur="3.6s" begin="-1.1s" repeatCount="indefinite" />
+          </circle>
+          <use href="#gh404-star-5" transform="translate(376 24) scale(1.15)" />
+          <use href="#gh404-star-5" transform="translate(96 92) scale(0.65)" fill="#60a5fa" />
+          <circle cx="696" cy="82" r="7.5" fill="url(#gh404-star-lamp)">
+            <animate attributeName="r" values="3;8.5;3" dur="3.6s" begin="-1.1s" repeatCount="indefinite" />
+          </circle>
+          <use href="#gh404-star-5" transform="translate(696 82) scale(0.85)" />
+        </g>
+        <g class="gh404-star-c">
+          <circle cx="638" cy="44" r="8.5" fill="url(#gh404-star-lamp)">
+            <animate attributeName="r" values="3.5;9.5;3.5" dur="4.3s" begin="-2.2s" repeatCount="indefinite" />
+          </circle>
+          <use href="#gh404-star-5" transform="translate(638 44) scale(0.95)" />
+          <circle cx="258" cy="76" r="7" fill="url(#gh404-star-lamp)">
+            <animate attributeName="r" values="3;8;3" dur="4.3s" begin="-2.2s" repeatCount="indefinite" />
+          </circle>
+          <use href="#gh404-star-5" transform="translate(258 76) scale(0.8)" fill="#38bdf8" />
+          <use href="#gh404-star-5" transform="translate(426 64) scale(0.55)" />
+        </g>
+        <g class="gh404-star-d">
+          <circle cx="52" cy="38" r="7" fill="url(#gh404-star-lamp)">
+            <animate attributeName="r" values="3;8;3" dur="5.1s" begin="-0.7s" repeatCount="indefinite" />
+          </circle>
+          <use href="#gh404-star-5" transform="translate(52 38) scale(0.85)" />
+          <use href="#gh404-star-5" transform="translate(212 28) scale(0.6)" />
+          <use href="#gh404-star-5" transform="translate(318 44) scale(0.65)" fill="#93c5fd" />
+          <circle cx="718" cy="146" r="7.5" fill="url(#gh404-star-lamp)">
+            <animate attributeName="r" values="3;8.5;3" dur="5.1s" begin="-0.7s" repeatCount="indefinite" />
+          </circle>
+          <use href="#gh404-star-5" transform="translate(718 146) scale(0.85)" />
+          <use href="#gh404-star-5" transform="translate(662 168) scale(0.6)" fill="#60a5fa" />
+        </g>
+      </g>
+
+      <g class="gh404-layer-far">
+        <circle cx="138" cy="94" r="15" fill="url(#gh404-moon-shade)" opacity="0.85" />
+        <circle cx="556" cy="96" r="76" fill="url(#gh404-planet-halo)" />
+        <ellipse cx="556" cy="98" rx="84" ry="18" fill="none" stroke="#60a5fa" stroke-opacity="0.28" stroke-width="4" transform="rotate(-15 556 98)" />
+        <circle cx="556" cy="96" r="46" fill="url(#gh404-planet-shade)" />
+        <path d="M514 82 Q556 96 598 78" fill="none" stroke="#7dd3fc" stroke-opacity="0.14" stroke-width="5" />
+        <path d="M512 104 Q558 118 600 100" fill="none" stroke="#38bdf8" stroke-opacity="0.1" stroke-width="3" />
+        <g clip-path="url(#gh404-planet-front)">
+          <ellipse cx="556" cy="98" rx="84" ry="18" fill="none" stroke="#7dd3fc" stroke-opacity="0.45" stroke-width="3.5" transform="rotate(-15 556 98)" />
+          <ellipse cx="556" cy="98" rx="73" ry="14" fill="none" stroke="#ff3b47" stroke-opacity="0.22" stroke-width="1.2" transform="rotate(-15 556 98)" />
+        </g>
+      </g>
+
+      <g class="gh404-layer-mid">
+        <path d="M0 245 L58 214 L118 220 L156 184 L204 184 L238 224 L310 232 L386 208 L442 208 L478 232 L564 198 L612 198 L652 226 L760 214 L760 360 L0 360 Z" fill="url(#gh404-mesa)" opacity="0.85" />
+        <g opacity="0.65">
+          <rect x="618" y="176" width="2.2" height="26" fill="#1e3554" />
+          <circle cx="619.1" cy="175" r="2.2" fill="#ff3b47" />
+        </g>
+        <path d="M0 264 Q180 226 365 256 T760 246 L760 360 L0 360 Z" fill="url(#gh404-dune-mid)" />
+        <path d="M0 264 Q180 226 365 256 T760 246" fill="none" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.5" />
+      </g>
+
+      <g class="gh404-layer-near">
+        <path d="M0 296 Q190 256 392 284 T760 278 L760 360 L0 360 Z" fill="url(#gh404-dune-front)" />
+        <path d="M0 296 Q190 256 392 284 T760 278" fill="none" stroke="#7dd3fc" stroke-opacity="0.26" stroke-width="1.4" />
+
+        <ellipse cx="328" cy="306" rx="46" ry="8" fill="url(#gh404-shadow)" />
+        <ellipse cx="472" cy="296" rx="28" ry="6" fill="url(#gh404-shadow)" />
+
+        <g class="gh404-character">
+          <path d="M308 214 C284 228 268 260 262 294 C284 298 304 296 318 292 Z" fill="url(#gh404-cloak-fold)" />
+          <path d="M312 186 C300 218 294 260 296 300 C316 304 342 303 358 298 C356 258 352 216 344 186 Z" fill="url(#gh404-cloak)" />
+          <path d="M326 196 C322 232 320 268 322 298" fill="none" stroke="#05080f" stroke-opacity="0.55" stroke-width="3" />
+          <path d="M312 192 C318 178 338 176 346 190 L368 212 L362 220 L338 206 Z" fill="#18263d" />
+          <path d="M304 168 C302 142 316 126 332 126 C348 126 360 142 358 166 C356 180 345 188 330 188 C314 188 305 180 304 168 Z" fill="url(#gh404-cloak)" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="1" />
+          <path d="M315 164 C315 148 324 140 335 140 C346 140 353 148 353 164 C353 175 345 182 334 182 C322 182 315 175 315 164 Z" fill="#05080f" />
+          <ellipse cx="329" cy="160" rx="2.5" ry="1.4" fill="#ff3b47" opacity="0.9" />
+          <ellipse cx="343" cy="160" rx="2.5" ry="1.4" fill="#ff3b47" opacity="0.9" />
+          <circle cx="329" cy="160" r="8" fill="url(#gh404-eye-glint)" opacity="0.6" />
+          <line x1="316" y1="150" x2="342" y2="170" stroke="#ff3b47" stroke-width="1.1" stroke-opacity="0.65" />
+          <path d="M306 184 Q330 194 352 184" fill="none" stroke="#ff3b47" stroke-opacity="0.45" stroke-width="2.4" stroke-linecap="round" />
+
+          <circle cx="372" cy="216" r="24" fill="url(#gh404-lantern-glow)" />
+          <rect x="366" y="210" width="11" height="14" rx="3" fill="#0d1829" stroke="#38bdf8" stroke-width="1.2" />
+          <circle cx="371.5" cy="217" r="3.2" fill="#e0f7ff" />
+        </g>
+
+        <g class="gh404-drone">
+          <ellipse cx="472" cy="214" rx="20" ry="11" fill="url(#gh404-drone-body)" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.1" />
+          <path d="M458 209 Q472 196 486 209" fill="#233754" stroke="#7dd3fc" stroke-opacity="0.35" stroke-width="1" />
+          <circle cx="464" cy="214" r="2.3" fill="#ff3b47" />
+          <circle cx="476" cy="214" r="1.6" fill="#38bdf8" opacity="0.85" />
+          <ellipse cx="472" cy="227" rx="8" ry="2.5" fill="#38bdf8" opacity="0.45" />
+        </g>
+      </g>
+    </svg>
+  </div>
+
+  <div class="gh404-body">
+    <div class="gh404-code" data-text="404">404</div>
+    <h2 class="gh404-title">This is not the web page you are looking for.</h2>
+    <p class="gh404-sub">The requested route does not exist or has been moved.</p>
+
+    <div class="gh404-terminal">
+      <span class="gh404-prompt">$</span>
+      <span class="gh404-cmd">curl -I /404</span>
+      <span class="gh404-status">HTTP/2 404 Not Found</span>
+    </div>
+
+    <div class="gh404-actions">
+      <a href="{{ '/' | relative_url }}" class="gh404-btn gh404-btn-primary">
+        <i class="fas fa-terminal"></i> cd ~/
+      </a>
+      <a href="{{ '/archives/' | relative_url }}" class="gh404-btn gh404-btn-secondary">
+        <i class="fas fa-archive"></i> Archives
+      </a>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    var stage = document.getElementById('gh404-stage');
+    if (!stage || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      return;
+    }
+
+    var far = stage.querySelector('.gh404-layer-far');
+    var mid = stage.querySelector('.gh404-layer-mid');
+    var near = stage.querySelector('.gh404-layer-near');
+
+    stage.addEventListener('mousemove', function (e) {
+      var rect = stage.getBoundingClientRect();
+      var x = (e.clientX - rect.left) / rect.width - 0.5;
+      var y = (e.clientY - rect.top) / rect.height - 0.5;
+
+      if (far) far.style.transform = 'translate(' + (-x * 8) + 'px, ' + (-y * 6) + 'px)';
+      if (mid) mid.style.transform = 'translate(' + (-x * 16) + 'px, ' + (-y * 10) + 'px)';
+      if (near) near.style.transform = 'translate(' + (x * 12) + 'px, ' + (y * 8) + 'px)';
+    });
+
+    stage.addEventListener('mouseleave', function () {
+      if (far) far.style.transform = '';
+      if (mid) mid.style.transform = '';
+      if (near) near.style.transform = '';
+    });
+  })();
+</script>

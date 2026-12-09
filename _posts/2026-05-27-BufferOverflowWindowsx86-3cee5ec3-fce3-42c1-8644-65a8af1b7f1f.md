@@ -1,5 +1,5 @@
 ---
-title: "Basic Buffer Over Flow Windows x86 Explained"
+title: "Basic Windows x86 Buffer Overflow Explained"
 date: 2026-05-28 00:00:00 +0000
 categories: [Low Level, x86Windows]
 tags: [Buffer Over Flow]
