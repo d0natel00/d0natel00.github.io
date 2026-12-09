@@ -167,6 +167,8 @@ $flame-svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' vi
 
 @mixin thm-htb-theme {
   --main-bg: #0e1624;
+  --bs-body-bg: #0e1624;
+  --bs-body-color: #b4c2dc;
   --mask-bg: #1c2940;
   --main-border-color: #24334d;
 
@@ -633,6 +635,7 @@ $flame-svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' vi
   }
 
   body {
+    background-color: var(--main-bg);
     background-image: radial-gradient(
         circle at 85% 12%,
         rgb(56 189 248 / 6%),
@@ -873,12 +876,13 @@ $flame-svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' vi
   }
 }
 
-html[data-mode='dark'] {
+html[data-mode='dark'],
+html[data-bs-theme='dark'] {
   @include thm-htb-theme;
 }
 
 @media (prefers-color-scheme: dark) {
-  html:not([data-mode]) {
+  html:not([data-mode]):not([data-bs-theme]) {
     @include thm-htb-theme;
   }
 }
