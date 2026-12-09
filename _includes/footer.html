@@ -1,15 +1,7 @@
-<style>
-  .glow-red-blue {
-    text-decoration: none; 
-    font-weight: bold;
-    animation: pulse-glow 4s infinite alternate ease-in-out;
-  }
-</style>
-
 <footer aria-label="Site Footer" class="d-flex flex-column flex-sm-row justify-content-between align-items-center text-muted gap-2 py-4 px-3 px-xl-5">
   <p>
     &copy; {{ 'now' | date: "%Y" }}
-    <a href="{{ site.social.links[0] }}" class="glow-red-blue">{{ site.social.name }}</a>.
+    <a href="{{ site.social.links[0] }}" class="glow-red-blue" data-text="{{ site.social.name }}">{{ site.social.name }}</a>.
     <span>All rights reserved.</span>
   </p>
 </footer>
