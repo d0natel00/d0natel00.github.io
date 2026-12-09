@@ -13,6 +13,10 @@
 - type: rss
   icon: "fas fa-rss"
   noblank: true
+
+- type: hackerone
+  icon: "fas fa-bug"
+  url: "https://hackerone.com/0xh1jack?type=user"
 # Uncomment and complete the url below to enable more contact options
 #
 # - type: mastodon

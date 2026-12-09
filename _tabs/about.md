@@ -18,17 +18,17 @@ order: 4
     justify-content: center;
     height: 220px;
     padding: 12px;
-    background: #121216;
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: var(--card-bg);
+    border: 1px solid var(--main-border-color);
     border-radius: 10px;
     overflow: hidden;
     transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
   }
 
   .hof-card:hover {
-    border-color: rgba(225, 29, 72, 0.45);
+    border-color: rgb(255 59 71 / 55%);
     transform: translateY(-2px);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    box-shadow: 0 8px 20px rgb(0 0 0 / 45%), 0 0 12px rgb(255 59 71 / 18%);
   }
 
   .hof-card img {

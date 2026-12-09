@@ -15,6 +15,7 @@ Hello Friend, I Hope You Are Well Now . Today I'm Going To Explain the Basics of
 BOF is a Coding Vulnerability, Where Languages That Requires From the Developer To Manage the Memory Manually Like: ( `C, C++` ) Lacks of Checking the Length of a Specific Input ; Which Made the Attacker Able To Over Flow the Memory Locations and Manipulate It To A Maliciuos Address That Executes Bad Stuff in The End ! 
 
 > Buffer Over Flow Exploits and Memory Allocations Differs From Platform To Another and CPU Architecture 
+{: .prompt-info }
 
 ## Windows Memory Stack (x86 CPUs):
 
