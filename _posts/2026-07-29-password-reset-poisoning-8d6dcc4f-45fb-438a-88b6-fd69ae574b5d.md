@@ -4,7 +4,7 @@ date: 2026-07-29 00:00:00 +0000
 categories: [Web, Injection]
 tags: [Password Reset Poisoning]
 image:
-  path: ../assets/img/8d6dcc4f-45fb-438a-88b6-fd69ae574b5d/thumb.gif
+  path: ../assets/img/8d6dcc4f-45fb-438a-88b6-fd69ae574b5d/ronaldo.gif
 ---
 
 Usually attackers gain password reset poisoning via Host Header Injection like Manipulating the `Host: ` header-value to `attacker.com` or Using Techiniques like `X-Forwarded-Host: attacker.com` but what if the developers made the process very easy and obvious .
@@ -50,6 +50,3 @@ requesting the token with the target domain enabling me to change the password f
 
 ![](../assets/img/8d6dcc4f-45fb-438a-88b6-fd69ae574b5d/6.png)
 *now, the attacker can change the password of the victim account*
-
-![](../assets/img/8d6dcc4f-45fb-438a-88b6-fd69ae574b5d/end.gif)
-*goodbye*
