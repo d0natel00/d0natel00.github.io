@@ -115,7 +115,7 @@ $mono-font: ui-monospace, 'JetBrains Mono', 'Fira Code', 'Cascadia Code',
   }
 }
 
-@mixin thm-htb-theme {
+@mixin custom_css {
   --main-bg: #0e1624;
   --bs-body-bg: #0e1624;
   --bs-body-color: #b4c2dc;
@@ -948,11 +948,11 @@ $mono-font: ui-monospace, 'JetBrains Mono', 'Fira Code', 'Cascadia Code',
 
 html[data-mode='dark'],
 html[data-bs-theme='dark'] {
-  @include thm-htb-theme;
+  @include custom_css;
 }
 
 @media (prefers-color-scheme: dark) {
   html:not([data-mode]):not([data-bs-theme]) {
-    @include thm-htb-theme;
+    @include custom_css;
   }
 }
