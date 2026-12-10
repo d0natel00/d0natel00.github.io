@@ -22,16 +22,73 @@ $mono-font: ui-monospace, 'JetBrains Mono', 'Fira Code', 'Cascadia Code',
   }
 }
 
-@keyframes pulse-glow {
+@-webkit-keyframes pulse-glow {
   0%,
   100% {
+    opacity: 0.88;
     color: #f1f5f9;
-    text-shadow: 0 0 6px rgb(255 59 71 / 55%), 0 0 14px rgb(0 229 255 / 28%);
+    text-shadow: 0 0 6px rgba(255, 59, 71, 0.55),
+      0 0 14px rgba(0, 229, 255, 0.3);
   }
 
   50% {
+    opacity: 1;
     color: #ffffff;
-    text-shadow: 0 0 10px rgb(0 229 255 / 60%), 0 0 20px rgb(255 59 71 / 45%);
+    text-shadow: 0 0 10px rgba(0, 229, 255, 0.85),
+      0 0 22px rgba(255, 59, 71, 0.65),
+      0 0 30px rgba(0, 229, 255, 0.35);
+  }
+}
+
+@keyframes pulse-glow {
+  0%,
+  100% {
+    opacity: 0.88;
+    color: #f1f5f9;
+    text-shadow: 0 0 6px rgba(255, 59, 71, 0.55),
+      0 0 14px rgba(0, 229, 255, 0.3);
+  }
+
+  50% {
+    opacity: 1;
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(0, 229, 255, 0.85),
+      0 0 22px rgba(255, 59, 71, 0.65),
+      0 0 30px rgba(0, 229, 255, 0.35);
+  }
+}
+
+@-webkit-keyframes footer-glitch-top {
+  0%,
+  82%,
+  100% {
+    -webkit-transform: translate(0, 0);
+    transform: translate(0, 0);
+    opacity: 0;
+  }
+
+  84% {
+    -webkit-transform: translate(-2px, -1px);
+    transform: translate(-2px, -1px);
+    opacity: 0.75;
+  }
+
+  88% {
+    -webkit-transform: translate(2px, 0);
+    transform: translate(2px, 0);
+    opacity: 0.55;
+  }
+
+  92% {
+    -webkit-transform: translate(-1px, 1px);
+    transform: translate(-1px, 1px);
+    opacity: 0.7;
+  }
+
+  96% {
+    -webkit-transform: translate(0, 0);
+    transform: translate(0, 0);
+    opacity: 0;
   }
 }
 
@@ -39,26 +96,65 @@ $mono-font: ui-monospace, 'JetBrains Mono', 'Fira Code', 'Cascadia Code',
   0%,
   82%,
   100% {
+    -webkit-transform: translate(0, 0);
     transform: translate(0, 0);
     opacity: 0;
   }
 
   84% {
+    -webkit-transform: translate(-2px, -1px);
     transform: translate(-2px, -1px);
     opacity: 0.75;
   }
 
   88% {
+    -webkit-transform: translate(2px, 0);
     transform: translate(2px, 0);
     opacity: 0.55;
   }
 
   92% {
+    -webkit-transform: translate(-1px, 1px);
     transform: translate(-1px, 1px);
     opacity: 0.7;
   }
 
   96% {
+    -webkit-transform: translate(0, 0);
+    transform: translate(0, 0);
+    opacity: 0;
+  }
+}
+
+@-webkit-keyframes footer-glitch-bottom {
+  0%,
+  80%,
+  100% {
+    -webkit-transform: translate(0, 0);
+    transform: translate(0, 0);
+    opacity: 0;
+  }
+
+  85% {
+    -webkit-transform: translate(2px, 1px);
+    transform: translate(2px, 1px);
+    opacity: 0.7;
+  }
+
+  89% {
+    -webkit-transform: translate(-2px, 0);
+    transform: translate(-2px, 0);
+    opacity: 0.5;
+  }
+
+  93% {
+    -webkit-transform: translate(1px, -1px);
+    transform: translate(1px, -1px);
+    opacity: 0.65;
+  }
+
+  97% {
+    -webkit-transform: translate(0, 0);
     transform: translate(0, 0);
     opacity: 0;
   }
@@ -68,26 +164,31 @@ $mono-font: ui-monospace, 'JetBrains Mono', 'Fira Code', 'Cascadia Code',
   0%,
   80%,
   100% {
+    -webkit-transform: translate(0, 0);
     transform: translate(0, 0);
     opacity: 0;
   }
 
   85% {
+    -webkit-transform: translate(2px, 1px);
     transform: translate(2px, 1px);
     opacity: 0.7;
   }
 
   89% {
+    -webkit-transform: translate(-2px, 0);
     transform: translate(-2px, 0);
     opacity: 0.5;
   }
 
   93% {
+    -webkit-transform: translate(1px, -1px);
     transform: translate(1px, -1px);
     opacity: 0.65;
   }
 
   97% {
+    -webkit-transform: translate(0, 0);
     transform: translate(0, 0);
     opacity: 0;
   }
@@ -733,35 +834,54 @@ $mono-font: ui-monospace, 'JetBrains Mono', 'Fira Code', 'Cascadia Code',
     letter-spacing: 0.04em;
     text-decoration: none;
     border-bottom: none !important;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-transform: translateZ(0);
+    transform: translateZ(0);
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    will-change: opacity, text-shadow, color;
+    -webkit-animation: pulse-glow 4s infinite alternate ease-in-out;
     animation: pulse-glow 4s infinite alternate ease-in-out;
+    -webkit-transition: -webkit-transform 0.2s ease;
     transition: transform 0.2s ease;
 
     &::before,
     &::after {
       content: attr(data-text);
       position: absolute;
-      inset: 0;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
       pointer-events: none;
       opacity: 0;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
     }
 
     &::before {
       color: #ff3b47;
+      -webkit-clip-path: inset(0 0 52% 0);
       clip-path: inset(0 0 52% 0);
+      -webkit-animation: footer-glitch-top 5s infinite ease-in-out;
       animation: footer-glitch-top 5s infinite ease-in-out;
     }
 
     &::after {
       color: #00e5ff;
+      -webkit-clip-path: inset(50% 0 0 0);
       clip-path: inset(50% 0 0 0);
+      -webkit-animation: footer-glitch-bottom 5s infinite ease-in-out;
       animation: footer-glitch-bottom 5s infinite ease-in-out;
     }
 
-    &:hover {
+    &:hover,
+    &:focus,
+    &:active {
       color: #ffffff !important;
       border-bottom: none !important;
-      text-shadow: 0 0 10px rgb(255 59 71 / 80%),
-        0 0 18px rgb(0 229 255 / 60%);
+      text-shadow: 0 0 10px rgba(255, 59, 71, 0.8),
+        0 0 18px rgba(0, 229, 255, 0.6);
     }
   }
 
@@ -931,9 +1051,9 @@ $mono-font: ui-monospace, 'JetBrains Mono', 'Fira Code', 'Cascadia Code',
     .gh404-star-c,
     .gh404-star-d,
     .gh404-drone,
-    footer .glow-red-blue,
     footer .glow-red-blue::before,
     footer .glow-red-blue::after {
+      -webkit-animation: none;
       animation: none;
     }
 
